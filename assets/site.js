@@ -110,13 +110,13 @@
     ['Materiały eksploatacyjne i zasilanie', 'Obsługa lotnisk, zaopatrzenie techniczne, źródła zasilania', 'materialy.html', 'odladzanie holowniki dzwignik fod boss moskit salkit rurociag zbiorniki akumulatory baterie lotnisko'],
     ['Bezpieczeństwo, ochrona i ratownictwo', 'OPBMR, wyposażenie ratownicze, fortyfikacje HESCO', 'bezpieczenstwo.html', 'opbmr sonics hesco bastion schron tratwa kamizelka kombinezon floodline powodz fortyfikacje survitec'],
     ['Symulatory szkoleniowe', 'Trenażery METS, MASS, ELGTR, system Argon', 'symulatory.html', 'symulator trenazer mets mass elgtr argon szkolenie ewakuacja'],
-    ['Uzbrojenie i środki bojowe', 'Torpedy MU-90', 'uzbrojenie.html', 'torpeda mu90 mu-90 uzbrojenie morskie'],
+    ['Uzbrojenie i środki bojowe', 'Torpedy MU90/IMPACT', 'uzbrojenie.html', 'torpeda mu90 mu-90 uzbrojenie morskie'],
     ['Kontakt', 'Megmar Logistics & Consulting, Kutno', 'kontakt.html', 'kontakt adres telefon email kutno'],
     ['O nas', 'Grupa firm rodzinnych z Kutna, dostawy od 2003 roku', 'o-nas.html', 'o nas firma profil zespol historia'],
     ['Aktualności i wiedza', 'Poradniki doboru sprzętu i informacje z życia firmy', 'aktualnosci.html', 'aktualnosci blog poradniki wpisy wiedza'],
     ['SNR i NRR: jak czytać tłumienie ochronników słuchu', 'Poradnik', 'wpis.html', 'snr nrr tlumienie ochronniki sluchu poradnik wpis'],
     ['Fortyfikacje HESCO', 'Zestawy fortyfikacyjne, schrony, bariery', 'bezpieczenstwo.html#fortyfikacje', 'hesco bastion fortyfikacje schron bariery'],
-    ['Torpedy MU-90', 'Uzbrojenie morskie', 'uzbrojenie.html', 'torpedy torpeda mu90 mu-90'],
+    ['Torpedy MU90/IMPACT', 'Uzbrojenie morskie', 'uzbrojenie.html', 'torpedy torpeda mu90 mu-90'],
     ['Polityka prywatności', 'Dane osobowe i pliki cookies', 'polityka-prywatnosci.html', 'polityka prywatnosci cookies rodo dane'],
     ['Biblioteka komponentów i dostępność', 'Z czego budujemy stronę i jak ją sprawdzamy', 'komponenty.html', 'komponenty dostepnosc wcag kontrast klawiatura formularz']
   ];
@@ -188,7 +188,7 @@
           var show = key === 'all' || it.getAttribute('data-brand') === key;
           it.hidden = !show; if (show) { n++; it.classList.add('in'); }
         });
-        if (fstatus) fstatus.textContent ='Liczba pozycji: ' + n + (key === 'all' ? ' (wszystkie marki)' : ' (' + b.textContent.trim() + ')');
+        if (fstatus) fstatus.textContent ='Liczba pozycji: ' + n + (key === 'all' ? ' (wszystkie)' : ' (' + b.textContent.trim() + ')');
       });
     });
   }

@@ -225,6 +225,11 @@ html:not(.js) .story-prog, html:not(.js) .sdot { display: none; }
 .glow, .spot, .phero { overflow-x: clip; }
 .js .story-steps li { opacity: 0.74; }
 .cmp td small.todo { color: var(--acc-2); }
+.cmp-swipe { display: none; margin-top: 14px; color: var(--muted); font-size: var(--s-small); }
+.cert.nodoc .doc { display: grid; place-items: center; background: repeating-linear-gradient(135deg, #18201c 0 14px, #141a17 14px 28px); }
+.cert .doc-ph { max-width: 16ch; text-align: center; color: var(--muted); font-size: var(--s-small); }
+@media (max-width: 1180px) { .hs:has(.hot.open) .hs-hint, .hs:has(.hot:focus-within) .hs-hint { visibility: hidden; } }
+@media (max-width: 900px) { .cmp-swipe { display: block; } }
 
 @media (max-width: 1180px) {
   .car-track { grid-auto-columns: calc((100% - 20px) / 2.4); }
