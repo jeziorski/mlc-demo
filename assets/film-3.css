@@ -221,6 +221,11 @@ html:not(.js) .story-prog, html:not(.js) .sdot { display: none; }
 .prow .thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .prow > div:last-child { padding: 20px 24px 20px 24px; }
 
+/* Poprawki po ocenie sedziego v2 (07.12) */
+.glow, .spot, .phero { overflow-x: clip; }
+.js .story-steps li { opacity: 0.74; }
+.cmp td small.todo { color: var(--acc-2); }
+
 @media (max-width: 1180px) {
   .car-track { grid-auto-columns: calc((100% - 20px) / 2.4); }
   .story, .cfg { grid-template-columns: minmax(0, 1fr); }
@@ -253,7 +258,10 @@ html:not(.js) .story-prog, html:not(.js) .sdot { display: none; }
   .car-track { grid-auto-columns: 78%; }
   .car .pcard { flex-direction: column; }
   .car .pcard .shot { width: 100%; aspect-ratio: 1; min-height: 0; }
-  .lb .car-btn { top: auto; bottom: 150px; width: 48px; height: 48px; }
+  .lb .car-btn { top: calc(42% - 24px); bottom: auto; width: 48px; height: 48px; }
+  .lb-cap { padding-inline: 4px; }
+  .creds b { font-size: var(--s-lead); white-space: normal; }
+  .creds > div { padding-right: 10px; }
   .lb-x { width: 48px; height: 48px; }
   .lb-strip .gal-th { width: 44px; height: 44px; }
   .certwall { grid-template-columns: minmax(0, 1fr); }
