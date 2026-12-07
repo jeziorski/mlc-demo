@@ -214,6 +214,13 @@ html:not(.js) .story-prog, html:not(.js) .sdot { display: none; }
 @keyframes vtIn { from { opacity: 0; transform: translateY(18px); } }
 @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
 
+/* Kafle dzialow (07.12, uwaga Daniela): zdjecie wypelnia cala wysokosc kafla od krawedzi do krawedzi,
+   jeden staly format niezaleznie od proporcji pliku zrodlowego. */
+.prow { grid-template-columns: 184px minmax(0, 1fr); gap: 0; align-items: stretch; padding: 0; }
+.prow .thumb { position: relative; aspect-ratio: auto; min-height: 176px; background: #cfd3cc; }
+.prow .thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.prow > div:last-child { padding: 20px 24px 20px 24px; }
+
 @media (max-width: 1180px) {
   .car-track { grid-auto-columns: calc((100% - 20px) / 2.4); }
   .story, .cfg { grid-template-columns: minmax(0, 1fr); }
@@ -239,6 +246,9 @@ html:not(.js) .story-prog, html:not(.js) .sdot { display: none; }
   .cmp thead b { padding-top: 0; }
 }
 @media (max-width: 680px) {
+  .prow { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0; }
+  .prow .thumb { min-height: 0; aspect-ratio: 16 / 9; }
+  .prow > div:last-child { padding: 16px 18px 16px; }
   .car-top { align-items: flex-start; flex-direction: column; }
   .car-track { grid-auto-columns: 78%; }
   .car .pcard { flex-direction: column; }
